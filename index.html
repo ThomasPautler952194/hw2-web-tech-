@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" width="900" height="540"></canvas>
+
+  <div id="ui">
+    <div class="row">
+      <button id="btnStart">Start</button>
+      <button id="btnReset">Reset</button>
+      <button>Menu</button>
+    </div>
+    <div class="row">
+      <span>Score: <span id="score">0</span></span>
+      <span>Time: <span id="time">60s</span></span>
+      <span>Goal: <span id="goal">15 crops</span></span>
+      <span id="status"></span>
+    </div>
+    <details>
+      <summary>How to Play</summary>
+      <div class="hint">
+        <p>You control the farmer (brown square with a yellow hat).</p>
+        <p>Use <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> to move and collect crops 🌾 that randomly appear.</p>
+        <p>Avoid scarecrows (wooden obstacles) — you can’t pass through them.</p>
+        <p>You have 60 seconds to collect at least 15 crops to win.</p>
+        <p>Press <kbd>P</kbd> to pause/resume. Use <strong>Start</strong> to begin and <strong>Reset</strong> to go back to the menu.</p>
+      </div>
+    </details>
+  </div>
+
+  <script defer src="main.js" type="module"></script>
+  <p class="hint">This game requires JavaScript enabled.</p>
+</body>
+</html>
